@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**lvictorma/lvictorma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">LVICTOR TRANSLATIONS</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>ROM Hacking • Traduções PT-BR 🇧🇷</strong>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+Projeto independente dedicado à tradução e localização de jogos clássicos para português brasileiro, com foco na fidelidade ao conteúdo original, na qualidade gráfica e na preservação da experiência de jogo.
+
+## 🎮 Projetos de tradução
+
+| Jogo | Plataforma | Status |
+| --- | --- | --- |
+| Saint Seiya: Saint Paradise | Game Boy | Em desenvolvimento |
+| Saint Seiya: Perfect Edition | WonderSwan Color | Em desenvolvimento |
+
+## 🛠️ Áreas de atuação
+
+- Tradução e localização de jogos.
+- ROM Hacking e engenharia reversa.
+- Edição de fontes, gráficos e interfaces.
+- Desenvolvimento de ferramentas de tradução.
+- Preservação de jogos clássicos.
+
+## 📦 Downloads
+
+As traduções serão disponibilizadas gratuitamente em formato de patch, acompanhadas de instruções de instalação e histórico de versões.
+
+## 🌐 Site oficial
+
+https://lvictorma.github.io
+
+---
+
+<p align="center">
+  <sub>
+    Projeto independente, sem fins lucrativos e sem vínculo com os detentores dos direitos autorais. Não distribuímos ROMs completas.
+  </sub>
+</p>
