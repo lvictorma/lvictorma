@@ -17,10 +17,11 @@ Iniciativa independente dedicada ao desenvolvimento de sistemas, ferramentas, ap
 
 ## Projetos
 
-| Projeto | Plataforma | Status |
-| --- | --- | --- |
-| [Saint Seiya Paradise](https://github.com/lvictorma/saint-seiya-paradise-ptbr) | Game Boy | Em desenvolvimento |
-| [Saint Seiya Perfect Edition](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr) | WonderSwan Color | Em desenvolvimento |
+| Projeto | Plataforma | Versão | Status |
+|---|---|---|---|
+| [Saint Seiya Paradise](https://github.com/lvictorma/saint-seiya-paradise-ptbr) | Game Boy | — | 🟡 Em desenvolvimento |
+| [Saint Seiya Perfect Edition](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr) | WonderSwan Color | [v0.90](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/tag/v0.90) | 🟢 Publicado |
+
 
 ## Portal oficial
 
