@@ -1,36 +1,35 @@
 
-![Soldier Dream Projects](https://lvictorma.github.io/assets/img/brand/sd-banner.png)
+<p align="center">
+  <img src="https://lvictorma.github.io/assets/img/brand/sd-banner.png" alt="Soldier Dream Projects" width="100%">
+</p>
 
 ## Sobre
 
-Soldier Dream Projects é uma iniciativa independente dedicada ao desenvolvimento de sistemas, aplicações web, ferramentas e traduções de jogos clássicos.
+Iniciativa independente dedicada ao desenvolvimento de sistemas, ferramentas, aplicações web e traduções de jogos clássicos, unindo inovação, tecnologia e nostalgia.
 
 ## Áreas de atuação
 
-### DEV
-Desenvolvimento de sistemas, aplicativos, automações e ferramentas.
-
-### RETRO
-Traduções PT-BR, ROM Hacking e preservação de jogos clássicos.
-
-### WEB
-Desenvolvimento de sites, portais e aplicações web.
+| Área | Atividades |
+| :---: | --- |
+| 💻 **DEV** | Desenvolvimento de sistemas, aplicativos e ferramentas. |
+| 🎮 **RETRO** | Traduções PT-BR, ROM Hacking e preservação de jogos clássicos. |
+| 🌐 **WEB** | Desenvolvimento de sites, portais e aplicações web. |
 
 ## Projetos
 
 | Projeto | Plataforma | Status |
-|---|---|---|
+| --- | --- | --- |
 | [Saint Seiya Paradise](https://github.com/lvictorma/saint-seiya-paradise-ptbr) | Game Boy | Em desenvolvimento |
 | [Saint Seiya Perfect Edition](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr) | WonderSwan Color | Em desenvolvimento |
 
 ## Portal oficial
 
-https://lvictorma.github.io
+🌐 [Soldier Dream Projects](https://lvictorma.github.io)
 
 ---
 
-**Soldier Dream Projects**
-
-Inovação e Nostalgia
-
-DEV • RETRO • WEB
+<p align="center">
+  <strong>SOLDIER DREAM PROJECTS</strong><br>
+  Inovação e Nostalgia<br>
+  DEV • RETRO • WEB
+</p>
