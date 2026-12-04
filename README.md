@@ -1,41 +1,36 @@
 
-<h1 align="center">LVICTOR TRANSLATIONS</h1>
+![Soldier Dream Projects](https://lvictorma.github.io/assets/img/brand/sd-banner.png)
 
-<p align="center">
-  <strong>ROM Hacking • Traduções PT-BR 🇧🇷</strong>
-</p>
+## Sobre
 
----
+Soldier Dream Projects é uma iniciativa independente dedicada ao desenvolvimento de sistemas, aplicações web, ferramentas e traduções de jogos clássicos.
 
-Projeto independente dedicado à tradução e localização de jogos clássicos para português brasileiro, com foco na fidelidade ao conteúdo original, na qualidade gráfica e na preservação da experiência de jogo.
+## Áreas de atuação
 
-## 🎮 Projetos de tradução
+### DEV
+Desenvolvimento de sistemas, aplicativos, automações e ferramentas.
 
-| Jogo | Plataforma | Status |
-| --- | --- | --- |
-| Saint Seiya: Saint Paradise | Game Boy | Em desenvolvimento |
-| Saint Seiya: Perfect Edition | WonderSwan Color | Em desenvolvimento |
+### RETRO
+Traduções PT-BR, ROM Hacking e preservação de jogos clássicos.
 
-## 🛠️ Áreas de atuação
+### WEB
+Desenvolvimento de sites, portais e aplicações web.
 
-- Tradução e localização de jogos.
-- ROM Hacking e engenharia reversa.
-- Edição de fontes, gráficos e interfaces.
-- Desenvolvimento de ferramentas de tradução.
-- Preservação de jogos clássicos.
+## Projetos
 
-## 📦 Downloads
+| Projeto | Plataforma | Status |
+|---|---|---|
+| [Saint Seiya Paradise](https://github.com/lvictorma/saint-seiya-paradise-ptbr) | Game Boy | Em desenvolvimento |
+| [Saint Seiya Perfect Edition](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr) | WonderSwan Color | Em desenvolvimento |
 
-As traduções serão disponibilizadas gratuitamente em formato de patch, acompanhadas de instruções de instalação e histórico de versões.
-
-## 🌐 Site oficial
+## Portal oficial
 
 https://lvictorma.github.io
 
 ---
 
-<p align="center">
-  <sub>
-    Projeto independente, sem fins lucrativos e sem vínculo com os detentores dos direitos autorais. Não distribuímos ROMs completas.
-  </sub>
-</p>
+**Soldier Dream Projects**
+
+Inovação e Nostalgia
+
+DEV • RETRO • WEB
