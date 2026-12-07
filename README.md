@@ -20,6 +20,7 @@ Iniciativa independente dedicada ao desenvolvimento de sistemas, ferramentas, ap
 | Projeto | Plataforma | Versão | Status |
 |---|---|---|---|
 | [Saint Seiya Perfect Edition](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr) | WonderSwan Color | [v0.90](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/tag/v0.90) | 🟢 Publicado |
+| [Saint Seiya Ougon Densetsu](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr) | NES / Famicom | [v1.00](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr/releases/tag/v1.00) | 🟢 Publicado |
 | [Saint Seiya Paradise](https://github.com/lvictorma/saint-seiya-paradise-ptbr) | Game Boy | — | 🟡 Em desenvolvimento |
 
 ## Portal oficial
